@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.canvas.Canvas?> <!-- Add Canvas import -->
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="javafx.drawing_pane_image.controller.DrawingAppController"
+            prefHeight="600" prefWidth="1000">
+
+    <children>
+        <VBox spacing="10" layoutX="20" layoutY="20">
+            <!-- Top Toolbar -->
+            <HBox spacing="10">
+                <Label text="Select Tool:"/>
+                <!-- Remove ComboBox -->
+                <!-- <ComboBox fx:id="toolSelector" prefWidth="150"/> -->
+                <!-- Add Buttons to select tools -->
+                <Button text="Line Tool" onAction="#onSelectLineTool"/>
+                <Button text="Angle Tool" onAction="#onSelectAngleTool"/>
+
+                <Button text="Load Image" onAction="#onLoadImage"/>
+                <Button text="Save" onAction="#onSave"/>
+                <Button text="Load" onAction="#onLoad"/>
+                <Button text="Undo" onAction="#onUndo"/>
+                <Button text="Redo" onAction="#onRedo"/>
+                <Button text="Delete" onAction="#onDelete"/>
+            </HBox>
+
+            <!-- Canvas Host -->
+            <!-- Change Pane to Canvas -->
+            <Canvas fx:id="canvasPane" width="960" height="550" style="-fx-border-color: gray;"/>
+        </VBox>
+    </children>
+</AnchorPane>

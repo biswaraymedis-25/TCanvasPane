@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import com.raymedis.text_on_canvas.modules.TCanvasPane?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.raymedis.text_on_canvas.MainController"
+      prefWidth="800" prefHeight="600"
+      spacing="10"
+      style="-fx-padding: 10;">
+
+    <!-- Your custom canvas component - just drop it in! -->
+    <TCanvasPane fx:id="textCanvas"
+                 VBox.vgrow="ALWAYS"
+                 style="-fx-background-color: white; -fx-border-color: #ddd;" />
+
+    <!-- Action buttons -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Clear All" onAction="#handleClearAll" />
+        <Button text="Save Image" onAction="#handleSaveImage" style="-fx-font-weight: bold;" />
+    </HBox>
+</VBox>

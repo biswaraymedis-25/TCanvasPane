@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="javafx.drawing_pane_image.MainController"
+            prefHeight="600" prefWidth="800">
+    <children>
+        <VBox spacing="10" layoutX="20" layoutY="20">
+            <HBox spacing="10">
+                <Label text="Select Tool:"/>
+                <ComboBox fx:id="toolSelector" prefWidth="200"/>
+            </HBox>
+            <Pane fx:id="canvasContainer" prefHeight="550" prefWidth="800"/>
+        </VBox>
+    </children>
+</AnchorPane>

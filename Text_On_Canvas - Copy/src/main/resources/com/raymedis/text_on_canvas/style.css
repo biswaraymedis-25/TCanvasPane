@@ -1,0 +1,10 @@
+.inline-text {
+    -fx-background-color: transparent;
+    -fx-border-color: #666;
+    -fx-border-width: 1;
+    -fx-padding: 2;
+    -fx-font-size: 14px;
+    -fx-text-fill: black;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}

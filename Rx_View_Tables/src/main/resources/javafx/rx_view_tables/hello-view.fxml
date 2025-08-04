@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="javafx.rx_view_tables.MainController"
+            prefWidth="1200.0" prefHeight="800.0">
+
+    <HBox spacing="10.0"
+          AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+          AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"
+          style="-fx-padding: 10;">
+
+        <!-- Left side: Table List -->
+        <VBox prefWidth="250.0" HBox.hgrow="NEVER" minWidth="250" maxWidth="250" >
+            <Label text="Tables" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+            <ListView fx:id="tableListView" VBox.vgrow="ALWAYS"/>
+        </VBox>
+
+        <!-- Right side: TableView -->
+        <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+            <Label text="Data" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+            <TableView fx:id="dataTableView" VBox.vgrow="ALWAYS"/>
+        </VBox>
+
+    </HBox>
+</AnchorPane>
